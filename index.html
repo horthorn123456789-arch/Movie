@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Films</title>
+    <!-- link css bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <!-- link js bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- icon bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- link responsive -->
+    <link rel="stylesheet" href="./style/responsive.css"> 
+    <!-- link banner -->
+    <link rel="stylesheet" href="./style/banner.css">
+    <!-- link card css -->
+     <link rel="stylesheet" href="./style/card.css">
+     <!-- link icon -->
+      <link rel="icon" href="https://previews.123rf.com/images/ylivdesign/ylivdesign1211/ylivdesign121100088/16526995-blue-movie-logo-on-a-black-background.jpg">
+</head>
+<style>
+    .modal-dialog.w-80{
+        max-width: 80%;  
+    }
+</style>
+<body>
+  <!-- nabar -->
+<header class="container-fluid bg-dark sticky-top p-0">
+         <nav class="container navbar navbar-expand-lg">
+            <a href="" class="navbar-brand fs-1 text-light">Movie</a>
+            <button type="button" class="btn btn-tranparent d-lg d-lg-none border-0 text-light justify-content-end" data-bs-toggle="offcanvas" data-bs-target="#offcanvasScrolling" >
+                <i class="bi bi-list fs-2"></i>
+            </button>
+         <div class="collapse navbar-collapse justify-content-end">
+            <ul class="navbar-nav align-items-center gap-5">
+                <li><a href="" class="nav-link text-light fs-5">Home</a></li>
+                <li><a href="" class="nav-link text-light fs-5">Schedule</a></li>
+                <li><a href="" class="nav-link text-light fs-5">Movie</a></li>
+                <li><a href="" class="nav-link text-light fs-5">News</a></li>
+                <li>
+                    <i class="bi bi-search text-light fs-5" data-bs-toggle="modal" data-bs-target="#exampleModal"></i>
+                </li>
+                <button type="button" class="btn btn-danger px-3">Sing in</button>
+            </ul>
+         </div>
+          </nav>
+</header>   
+<!-- Modal -->
+<div class="modal fade" id="exampleModal"  tabindex="-1"  aria-labelledby="exampleModalLabel"  aria-hidden="true">
+  <div class="modal-dialog w-80  ">
+    <div class="modal-content ">
+      <div class="modal-header ">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Search</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <input type="text" class="form-control h-100 border-0" placeholder="Enter Seach Movie.....">
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ofcanvas -->
+<div class="offcanvas offcanvas-start  bg-dark" data-bs-scroll="true" data-bs-backdrop="false" tabindex="-1" id="offcanvasScrolling" aria-labelledby="offcanvasScrollingLabel">
+  <div class="offcanvas-header border-bottom">
+    <h1 class="offcanvas-title fw-bold text-light" id="offcanvasScrollingLabel">Movie</h1>
+    <button type="button" class="btn-close bg-light" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+       <ul class="navbar-nav  gap-3">
+                <li><a href="" class="nav-link text-light fs-5">Home</a></li>
+                <li><a href="" class="nav-link text-light fs-5">Schedule</a></li>
+                <li><a href="" class="nav-link text-light fs-5">Movie</a></li>
+                <li><a href="" class="nav-link text-light fs-5">News</a></li>
+                <li>
+                    <i class="bi bi-search text-light fs-5" data-bs-toggle="modal" data-bs-target="#exampleModal"></i>
+                </li>
+                <button type="button" class="btn btn-danger px-3">Sing in</button>
+            </ul>
+   </div>  
+</div>
+ <!-- main content -->
+  <main class="container-fluid p-0 ">
+    <!-- banner  -->
+     <section class="w-100 banner">
+        <div class="opacity"></div> 
+        <div class="container d-flex flex-column justify-content-center h-100 ps-md-5 position-absolute z-3">
+            <div class="col-12 col-lg-6 mt-md-5 ps-md-5 ">
+               <h1 class="text-light banner_title">Movie TiTle</h1>
+                <p class="text-light my-4">Lorem ipsum dolor sit amet consectetur adipisicingelit.Ducimus,<br> recusandae
+                  Lorem ipsum dolor sit amet consectetur adipisicing <br> elit. Cum, sit?
+                </p>
+                 <button type="button" class="btn btn-danger px-5 fs-4">Book Now</button>
+            </div>
+        </div>
+     </section>
+     <!-- Title and seach  -->
+      <section class="w-100 bg-dark">
+          <div class="container">
+              <div class="row m-auto align-items-center py-3 border-bottom border-5 border-danger">
+                      <div class="col-8 p-0">
+                          <!-- title -->
+                          <h3 class="text-light m-0">OPENING THIS WEEK</h3>    
+                    </div>
+                    <div class="col-4 p-0  position-relative">
+                          <input type="text" name="" id="" class="form-control shadow-none " placeholder="Seach.....">
+                          <i class="bi bi-search text-dark fs-5 position-absolute   " style="right: 10px; top: 3px;"></i>      
+                    </div>
+              </div> 
+              <!-- buttom item -->
+               <div class="row bg-dark py-4 gap-4 ms-2 ms-lg-0 ms-sm-0 ">
+                  <button class="col-3  col-sm-2 col-lg-1 btn btn-danger text-light">All Films</button>
+                  <button class="col-3  col-sm-2 col-lg-1 btn btn-outline-danger text-light">2D</button>
+                  <button class="col-3  col-sm-2 col-lg-1 btn btn-outline-danger text-light">3D</button>
+                  <button class="col-5  col-sm-2 col-lg-1 btn btn-outline-danger text-light">IMAX</button>
+                  <button class="col-5  col-sm-2 col-lg-1 btn btn-outline-danger text-light">IMAX 3D</button>
+               </div>
+          </div>  
+      </section>
+      <!-- movie card -->
+       <section class="w-100 bg-dark">
+           <div class="container p-0 "> 
+            <div class="row m-auto   ">
+                    <!-- card 1 -->
+                <div class="col-12 col-sm-6 col-lg-3  my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="./assets/images/all1.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 2 -->
+                <div class="col-12 col-sm-6 col-lg-3 my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/736x/89/cc/22/89cc224af0321224d7b1a57ef655c3e3.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 3 -->
+                <div class="col-12 col-sm-6 col-lg-3 my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/736x/87/e9/9e/87e99eb0661a04d5350105727ac3be23.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 4 -->
+                <div class="col-12 col-sm-6 col-lg-3 my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/1200x/67/4e/b6/674eb674005d93f4d683cee78b7751ce.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 5 -->
+                <div class="col-12 col-sm-6 col-lg-3  my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/736x/16/73/9a/16739ac719438bc63d86f83effdd0f06.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 6 -->
+                <div class="col-12 col-sm-6 col-lg-3  my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/736x/54/7f/db/547fdb1272be0c28afea9b15dc6ffb2c.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 7 -->
+                <div class="col-12 col-sm-6 col-lg-3 my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/1200x/76/4e/10/764e108acfdd8332f92b2d5c3f7ce1d2.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+                    <!-- card 8 -->
+                <div class="col-12 col-sm-6 col-lg-3  my-2" id="card-movie">
+                    <div class="card h-100 border-2 border-danger bg-dark">
+                       <div class="card-header h-75">
+                          <img class="w-100 h-100 rounded-2 img-thumbnail" src="https://i.pinimg.com/1200x/32/33/87/32338792eea47bf9f68e8c624ac47d90.jpg" alt="abc">
+                       </div>
+                       <div class="card-body h-25">
+                            <h5 class="text-light">Venom</h5>
+                             <p class="m-0 text-secondary">120 mn | Action</p>
+                       </div>
+                  </div>
+               </div>
+               
+            </div>
+           </div>
+       </section>
+  </main>
+<!-- footer -->
+
+</body>
+</html>

@@ -1,0 +1,38 @@
+                                 
+@media (max-width: 575.98px) {
+     .offcanvas{
+       width: 75% !important;
+   }
+   .banner_title{
+      font-size: 60px !important;
+    }
+    .banner{
+        height: 92vh;
+    }
+}
+
+@media (min-width: 576px) {
+     .offcanvas{
+        width: 75% !important;
+   }
+    .banner_title{
+      font-size: 60px !important;
+    }
+    .banner{
+        height: 50vh;
+    }
+}
+
+@media (min-width: 992px) {
+     .offcanvas{
+        width: 75% !important;
+   }
+    .banner_title{
+      font-size: 60px !important;
+    }
+    .banner{
+        height: 90vh;
+    }
+}
+
+
